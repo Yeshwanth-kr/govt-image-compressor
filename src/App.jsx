@@ -162,9 +162,7 @@ export default function App() {
               step="5"
               aria-label="Target file size limit in Kilobytes"
               value={targetSize}
-              onChange={(e) => {
-                if (e.target.files?.[0]) validateAndSetFile(e.target.files[0]);
-              }}
+              onChange={(e) => setTargetSize(Number(e.target.value))}
               disabled={preset !== "custom"}
               className="w-full h-2 bg-gray-200 rounded-lg appearance-none cursor-pointer accent-blue-600 disabled:opacity-60"
             />
@@ -438,7 +436,7 @@ export default function App() {
       {/* After: Explicitly styled with text-gray-500 or text-gray-600 */}
       <footer className="mt-12 py-6 text-center border-t border-gray-200">
         <p className="text-xs text-gray-600">
-          © 2026 resizer.yeshwanth.online • Built securely for automated
+          © 2026 resizer.yeshwanth.net • Built securely for automated
           document preparation.
         </p>
       </footer>
