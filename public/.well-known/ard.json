@@ -1,0 +1,15 @@
+{
+  "entries": [
+    {
+      "@context": "https://agenticresourcediscovery.org/context/v1",
+      "identifier": "urn:air:resizer.yeshwanth.net:documentation:llms",
+      "displayName": "GovtPhotoResizer Documentation & Overview",
+      "type": "text/markdown",
+      "url": "https://resizer.yeshwanth.net/llms.txt",
+      "representativeQueries": [
+        "How do I compress a passport photo under 50KB or a signature under 20KB for SSC, UPSC, or IBPS?",
+        "Does GovtPhotoResizer upload images to a server or process them locally?"
+      ]
+    }
+  ]
+}

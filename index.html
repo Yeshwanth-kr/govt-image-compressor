@@ -3,7 +3,7 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>GovtPhotoResizer | Compress Photo &amp; Signature to 20KB/50KB</title>
+    <title>GovtPhotoResizer | Compress Photo & Signature to 20KB/50KB</title>
     <meta
       name="description"
       content="Free online tool to compress and resize passport photos and signatures for Indian government portals (SSC, UPSC, IBPS, State PSC). Convert images under 20KB/50KB securely in your browser."
@@ -15,14 +15,22 @@
     <meta name="author" content="V Yeshwanth Krishna" />
     <meta name="robots" content="index, follow" />
     <link rel="canonical" href="https://resizer.yeshwanth.net/" />
+    <link rel="ard" href="/.well-known/ard.json" />
     <meta name="theme-color" content="#0f172a" />
+
+    <!-- Icons & PWA -->
+    <link rel="icon" type="image/png" href="/favicon-96x96.png" sizes="96x96" />
+    <link rel="shortcut icon" href="/favicon.ico" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
+    <meta name="apple-mobile-web-app-title" content="GovtPhotoResizer" />
+    <link rel="manifest" href="/site.webmanifest" />
 
     <!-- Open Graph -->
     <meta property="og:type" content="website" />
     <meta property="og:url" content="https://resizer.yeshwanth.net/" />
     <meta
       property="og:title"
-      content="GovtPhotoResizer | Free Photo &amp; Signature Compressor"
+      content="GovtPhotoResizer | Free Photo & Signature Compressor"
     />
     <meta
       property="og:description"
@@ -30,14 +38,14 @@
     />
     <meta
       property="og:image"
-      content="https://resizer.yeshwanth.net/og-preview.png"
+      content="https://resizer.yeshwanth.net/web-app-manifest-512x512.png"
     />
 
     <!-- Twitter Card -->
-    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:card" content="summary" />
     <meta
       name="twitter:title"
-      content="GovtPhotoResizer | Free Photo &amp; Signature Compressor"
+      content="GovtPhotoResizer | Free Photo & Signature Compressor"
     />
     <meta
       name="twitter:description"
@@ -45,11 +53,8 @@
     />
     <meta
       name="twitter:image"
-      content="https://resizer.yeshwanth.net/og-preview.png"
+      content="https://resizer.yeshwanth.net/web-app-manifest-512x512.png"
     />
-
-    <!-- Icon -->
-    <link rel="icon" type="image/png" sizes="48x48" href="/favicon.png" />
 
     <!-- Structured Data: WebApplication -->
     <script type="application/ld+json">
@@ -58,6 +63,8 @@
         "@type": "WebApplication",
         "name": "GovtPhotoResizer",
         "url": "https://resizer.yeshwanth.net/",
+        "image": "https://resizer.yeshwanth.net/web-app-manifest-512x512.png",
+        "logo": "https://resizer.yeshwanth.net/web-app-manifest-512x512.png",
         "description": "Browser-based passport photo and signature compressor and resizer with presets for SSC, UPSC, IBPS, and State PSC portals.",
         "applicationCategory": "MultimediaApplication",
         "operatingSystem": "Any",

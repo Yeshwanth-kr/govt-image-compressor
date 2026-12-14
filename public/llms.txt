@@ -1,0 +1,16 @@
+# GovtPhotoResizer
+
+> 100% client-side passport photo and signature resizer and compressor for Indian government examination and recruitment portals (SSC, UPSC, IBPS, State PSC), built with React, Tailwind CSS, and Vite.
+
+## Resources
+
+- [Live Application](https://resizer.yeshwanth.net/): Production deployment of GovtPhotoResizer.
+- [Source Code Repository](https://github.com/Yeshwanth-kr/govt-image-compressor): Open-source React and Vite implementation.
+- [Author Portfolio](https://yeshwanth.net/): Full-stack projects and browser utilities by V Yeshwanth Krishna.
+- [Sitemap](https://resizer.yeshwanth.net/sitemap.xml): XML sitemap for search and agent discovery.
+
+## Presets & Capabilities
+
+- **Passport Photo Preset:** Resizes images to `200 x 230 px` and compresses JPEG output under `50 KB` locally in browser memory.
+- **Signature Preset:** Resizes signatures to `140 x 60 px` and compresses output under `20 KB`.
+- **Portal Profiles & Custom Mode:** Built-in presets for SSC, UPSC, IBPS, and State PSCs plus manual pixel width, height, and KB target controls.
